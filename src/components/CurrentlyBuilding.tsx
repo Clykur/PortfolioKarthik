@@ -12,7 +12,7 @@ export const CurrentlyBuilding = () => {
               Clykur — Digital Product Studio
             </h3>
             <span className="business-meta">
-              Founder &amp; Engineering Lead · Active Digital Studio
+              Software Developer &amp; Engineering Lead · Active Digital Studio
             </span>
           </div>
 

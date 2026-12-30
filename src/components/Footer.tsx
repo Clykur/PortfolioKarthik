@@ -20,7 +20,7 @@ export const Footer = () => {
               Karthik Naramala
             </p>
             <p className="text-[0.72rem] text-[var(--ink-muted)] font-ui">
-              Software Developer &amp; Product Builder · Software Engineer @ Wipro · Co-founder @ Clykur
+              Software Developer &amp; Product Builder · Software Engineer @ Wipro · Software Developer @ Clykur
             </p>
           </div>
         </div>

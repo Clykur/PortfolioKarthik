@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/resume", "destination": "/resume.html" },
+    { "source": "/((?!assets|favicon|apple-touch|logo\\.svg|robots\\.txt|resume\\.html).*)$", "destination": "/index.html" }
+  ]
+}
+

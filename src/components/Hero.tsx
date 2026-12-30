@@ -23,7 +23,7 @@ export const Hero = () => {
           <span className="byline">By Karthik Naramala</span>
           <span className="dateline">Bangalore, India · Available Worldwide</span>
           <span className="byline text-xs font-mono font-normal">
-            Co-Founder @ Clykur · Software Engineer @ Wipro (SAP ABAP / HANA · {abapExp.formattedYears})
+            Software Developer @ Clykur · Software Engineer @ Wipro (SAP ABAP / HANA · {abapExp.formattedYears})
           </span>
         </div>
 
@@ -43,7 +43,7 @@ export const Hero = () => {
 
           <p className="drop-cap">
             I build thoughtful digital products, from interfaces to production-ready enterprise systems. Currently working as a Software Engineer at{" "}
-            <strong>Wipro</strong> on <strong>ABAP on HANA</strong> with {abapExp.formattedYears} of hands-on experience in <strong>SAP ABAP</strong>, Core Data Services (CDS), and enterprise data pushdown workflows. Co-founder at{" "}
+            <strong>Wipro</strong> on <strong>ABAP on HANA</strong> with {abapExp.formattedYears} of hands-on experience in <strong>SAP ABAP</strong>, Core Data Services (CDS), and enterprise data pushdown workflows. Software Developer at{" "}
             <a
               href="https://www.clykur.com"
               target="_blank"

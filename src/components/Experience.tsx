@@ -30,7 +30,7 @@ export const Experience = () => {
     {
       period: "2024 — Present",
       company: "Clykur",
-      role: "Co-Founder / Software Developer",
+      role: "Software Developer",
       location: "Bangalore, India",
       summary:
         "Co-founded Clykur, a digital product engineering studio. Leading technical architecture across client and studio products from specification to deployment.",

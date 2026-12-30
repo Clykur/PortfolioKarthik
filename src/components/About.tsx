@@ -25,7 +25,7 @@ export const About = () => {
             </p>
 
             <p>
-              As co-founder and technical lead at <strong>Clykur</strong> (
+              As a software developer and technical lead at <strong>Clykur</strong> (
               <a
                 href="https://www.clykur.com"
                 target="_blank"
@@ -62,7 +62,7 @@ export const About = () => {
           <div className="quick-news-item">
             <h4 className="quick-news-title">Studio Venture · Clykur</h4>
             <p className="mb-2">
-              Co-founder &amp; Technical Lead. Leading technical architecture, database contracts, and full-stack delivery across internal SaaS ventures and client engagements.
+              Software Developer &amp; Technical Lead. Leading technical architecture, database contracts, and full-stack delivery across internal SaaS ventures and client engagements.
             </p>
             <div className="flex items-center gap-3 pt-1">
               <a

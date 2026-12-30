@@ -1,6 +1,6 @@
 # Karthik Naramala — Developer Portfolio
 
-Personal developer portfolio and production software showcase for **Karthik Naramala**, Software Engineer & Product Builder, Co-founder @ [Clykur](https://www.clykur.com/).
+Personal developer portfolio and production software showcase for **Karthik Naramala**, Software Engineer & Product Builder, Software Developer @ [Clykur](https://www.clykur.com/).
 
 - **Live URL**: [https://karthiknaramala.clykur.com](https://karthiknaramala.clykur.com)
 - **GitHub**: [https://github.com/karthiknaramala9949](https://github.com/karthiknaramala9949)
